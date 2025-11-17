@@ -1,0 +1,15 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Inter:wght@400');
+    </style>
+    <linearGradient id="bg-gradient" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#0F0C29" />
+      <stop offset="50%" stop-color="#302B63" />
+      <stop offset="100%" stop-color="#0F0C29" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg-gradient)" />
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="'Lora', serif" font-size="90" font-weight="600" fill="#E0D6FF" style="text-shadow: 0 0 15px rgba(224, 214, 255, 0.5);">The Oracle of Changes</text>
+  <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-family="'Inter', sans-serif" font-size="24" fill="#C4B5FD" opacity="0.8">iching.im</text>
+</svg>
