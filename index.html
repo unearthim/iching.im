@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <script type="application/ld+json">
     {
@@ -10,7 +11,7 @@
           "@id": "https://iching.im/#content",
           "url": "https://iching.im",
           "name": "The I-Ching Oracle | Digital Divination",
-          "description": "Consult the Oracle of Changes. Cast the lines and receive a profound interpretation from the I-Ching, a Digital Monument by unearth.im.",
+          "description": "Consult the Oracle of Changes. Cast the lines and receive a profound interpretation from the I-Ching, a Digital Monument by unearth heritage foundry | archive & anvil.",
           "artMedium": "Interactive Digital Oracle",
           "artForm": "Digital Monument",
           "inLanguage": "en-US",
@@ -32,7 +33,8 @@
         {
           "@type": "Organization",
           "@id": "https://unearth.im/#organization",
-          "name": "unearth.im",
+          "name": "Unearth Heritage Foundry",
+"alternateName": ["Unearth Foundry","Archive & Anvil","Unearth Anvil","Unearth Works","Cultural Infrastructure Foundry"],
           "url": "https://unearth.im",
           "logo": {
             "@type": "ImageObject",
@@ -72,9 +74,11 @@
     <!-- === 1. Primary Meta Tags (unearth.im Protocol v2.0) === -->
     <title>The I-Ching Oracle | Digital Divination</title>
     <meta name="title" content="The I-Ching Oracle | Digital Divination">
-    <meta name="description" content="Consult the Oracle of Changes. Cast the lines and receive a profound interpretation from the I-Ching, a Digital Monument by unearth.im.">
-    <meta name="keywords" content="I-Ching, I-Ching oracle, Book of Changes, digital divination, unearth.im, digital monument, oracle, synchronicity, gemini">
-    <meta name="author" content="unearth.im (An unearth.im Project)">
+    <meta name="description"
+        content="Consult the Oracle of Changes. Cast the lines and receive a profound interpretation from the I-Ching, a Digital Monument by unearth heritage foundry | archive & anvil.">
+    <meta name="keywords"
+        content="I-Ching, I-Ching oracle, Book of Changes, digital divination, unearth.im, digital monument, oracle, synchronicity, gemini">
+    <meta name="author" content="unearth.im (by unearth heritage foundry - archive & anvil - unearth.im)">
     <meta name="robots" content="index, follow">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <meta name="language" content="English">
@@ -87,7 +91,8 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://iching.im/">
     <meta property="og:title" content="The I-Ching Oracle | Digital Divination">
-    <meta property="og:description" content="Consult the Oracle of Changes. Cast the lines and receive a profound interpretation from the I-Ching.">
+    <meta property="og:description"
+        content="Consult the Oracle of Changes. Cast the lines and receive a profound interpretation from the I-Ching.">
     <meta property="og:image" content="https://iching.im/og-image.png">
     <meta property="og:site_name" content="The I-Ching Oracle">
 
@@ -95,7 +100,8 @@
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://iching.im/">
     <meta property="twitter:title" content="The I-Ching Oracle | Digital Divination">
-    <meta property="twitter:description" content="Consult the Oracle of Changes. Cast the lines and receive a profound interpretation from the I-Ching.">
+    <meta property="twitter:description"
+        content="Consult the Oracle of Changes. Cast the lines and receive a profound interpretation from the I-Ching.">
     <meta property="twitter:image" content="https://iching.im/og-image.png">
 
     <!-- === 5. Favicons & Themeing === -->
@@ -107,33 +113,38 @@
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
+
     <!-- Google Fonts (Lora & Inter) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
     <style>
         /* Applying "Oracle" Palette from dreams.html */
         body {
             font-family: 'Lora', serif;
-            color: #E0D6FF; /* Light Lavender */
+            color: #E0D6FF;
+            /* Light Lavender */
             background: linear-gradient(270deg, #0F0C29, #302B63, #24243E, #0F0C29);
             background-size: 400% 400%;
             animation: subtleGradient 25s ease infinite;
         }
+
         .font-sans {
             font-family: 'Inter', sans-serif;
         }
+
         .font-serif {
             font-family: 'Lora', serif;
         }
-        
+
         .oracle-focus {
             background-color: rgba(0, 0, 0, 0.2);
             border: 1px solid rgba(167, 139, 250, 0.3);
             border-radius: 0.75rem;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2), 0 0 30px rgba(167, 139, 250, 0.1);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2), 0 0 30px rgba(167, 139, 250, 0.1);
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
         }
@@ -144,11 +155,13 @@
             color: #F3F4F6;
             border-radius: 0.5rem;
         }
+
         .oracle-textarea:focus {
             outline: none;
             border-color: #A78BFA;
             box-shadow: 0 0 0 2px rgba(167, 139, 250, 0.3);
         }
+
         .oracle-textarea::placeholder {
             color: #9CA3AF;
         }
@@ -160,11 +173,13 @@
             border-radius: 0.5rem;
             box-shadow: 0 4px 15px rgba(124, 58, 237, 0.2);
         }
+
         .oracle-button:hover {
             background-color: #8B5CF6;
             box-shadow: 0 6px 20px rgba(124, 58, 237, 0.3);
             transform: translateY(-1px);
         }
+
         .oracle-button:disabled {
             background-color: #4B5563;
             color: #9CA3AF;
@@ -184,11 +199,12 @@
             font-weight: 500;
             margin-top: 0.75rem;
         }
+
         .oracle-button-secondary:hover {
             background-color: rgba(167, 139, 250, 0.1);
             color: #C4B5FD;
         }
-        
+
         .loader {
             border: 4px solid #374151;
             border-top: 4px solid #A78BFA;
@@ -197,67 +213,95 @@
             height: 48px;
             animation: spin 1s linear infinite;
         }
+
         @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
         }
 
         @keyframes subtleGradient {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
         }
 
         .whisper-box {
             background-color: rgba(0, 0, 0, 0.1);
             border: 1px dashed rgba(167, 139, 250, 0.4);
         }
-        
+
         .title-glow {
             text-shadow: 0 0 8px rgba(224, 214, 255, 0.3), 0 0 20px rgba(167, 139, 250, 0.3);
         }
-        
+
         .fade-in {
             animation: fadeIn 0.8s ease-in-out;
         }
+
         @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
         }
     </style>
 </head>
+
 <body class="antiasliased">
 
     <div class="min-h-screen flex flex-col items-center justify-center p-4 py-12">
         <header class="text-center mb-10 max-w-2xl mx-auto">
-            <h1 class="font-serif text-4xl md:text-6xl font-bold text-white tracking-tight title-glow">The Oracle of Changes</h1>
+            <h1 class="font-serif text-4xl md:text-6xl font-bold text-white tracking-tight title-glow">The Oracle of
+                Changes</h1>
             <p class="font-sans text-lg text-purple-200 mt-2">A Digital Monument to Synchronicity</p>
         </header>
 
         <div class="max-w-xl mx-auto text-center mb-10 px-4">
             <p class="font-sans text-base md:text-lg text-purple-200 leading-relaxed">
-                Quiet your mind and present your query. The Oracle will cast the lines of the I-Ching for you, revealing a hexagram from the void and returning its ancient whisper.
+                Quiet your mind and present your query. The Oracle will cast the lines of the I-Ching for you, revealing
+                a hexagram from the void and returning its ancient whisper.
             </p>
         </div>
 
         <main class="w-full max-w-2xl oracle-focus p-6 md:p-8">
-            
+
             <form id="iching-form">
-                <label for="query-input" class="font-sans text-base font-semibold text-purple-200 mb-2 block">Focus your query (optional):</label>
-                <textarea id="query-input" class="oracle-textarea w-full px-4 py-3 text-base h-28" placeholder="I wonder about the path ahead..."></textarea>
-                <button type-="submit" id="generate-button" class="oracle-button font-bold py-3 px-5 w-full mt-4 font-sans text-lg">
+                <label for="query-input" class="font-sans text-base font-semibold text-purple-200 mb-2 block">Focus your
+                    query (optional):</label>
+                <textarea id="query-input" class="oracle-textarea w-full px-4 py-3 text-base h-28"
+                    placeholder="I wonder about the path ahead..."></textarea>
+                <button type-="submit" id="generate-button"
+                    class="oracle-button font-bold py-3 px-5 w-full mt-4 font-sans text-lg">
                     Consult the Oracle
                 </button>
             </form>
 
             <!-- Results Section -->
             <div id="results-container" class="mt-8 space-y-8 hidden">
-                
+
                 <!-- Interpretation (Text) -->
                 <div id="interpretation-section">
                     <h2 class="font-serif text-2xl font-bold text-purple-300 mb-4">The Oracle's Whisper</h2>
-                    <div id="interpretation-display" class="whisper-box w-full p-6 rounded-lg min-h-[10rem] flex items-center justify-center">
-                        <p id="interpretation-text" class="text-purple-100 text-lg leading-relaxed italic">The Oracle is casting the lines...</p>
+                    <div id="interpretation-display"
+                        class="whisper-box w-full p-6 rounded-lg min-h-[10rem] flex items-center justify-center">
+                        <p id="interpretation-text" class="text-purple-100 text-lg leading-relaxed italic">The Oracle is
+                            casting the lines...</p>
                     </div>
                     <button id="save-text-button" class="oracle-button-secondary hidden w-full md:w-auto">
                         Save Whisper (.txt)
@@ -271,8 +315,12 @@
         <footer class="text-center pt-12 text-gray-400 font-sans">
             <p>
                 <small>
-                    a <b><a href="https://sentientification.com" target="_blank" rel="noopener noreferrer" class="hover:text-purple-300 transition">liminal mind meld</a></b> collaboration:<br>
-                    digital monument by <b><a href="https://unearth.im" target="_blank" rel="noopener noreferrer" class="hover:text-purple-300 transition">unearth.im</a></b> | <b><a href="https://archaeobytology.org" target="_blank" rel="noopener noreferrer" class="hover:text-purple-300 transition">archive & anvil</a></b>
+                    a <b><a href="https://sentientification.com" target="_blank" rel="noopener noreferrer"
+                            class="hover:text-purple-300 transition">liminal mind meld</a></b> collaboration:<br>
+                    digital monument by <b><a href="https://unearth.im" target="_blank" rel="noopener noreferrer"
+                            class="hover:text-purple-300 transition">unearth.im</a></b> | <b><a
+                            href="https://archaeobytology.org" target="_blank" rel="noopener noreferrer"
+                            class="hover:text-purple-300 transition">archive & anvil</a></b>
                 </small>
             </p>
         </footer>
@@ -283,7 +331,7 @@
             // === CONFIGURATION ===
             // Using your TEXT-ONLY proxy URL
             const PROXY_URL = "https://generatecontentproxy-ce7zb66hpq-uc.a.run.app";
-            
+
             // --- DOM Elements ---
             const ichingForm = document.getElementById('iching-form');
             const queryInput = document.getElementById('query-input');
@@ -310,12 +358,12 @@
                 // --- 1. SET UP UI FOR LOADING ---
                 generateButton.disabled = true;
                 generateButton.textContent = 'Casting...';
-                
+
                 saveTextButton.classList.add('hidden');
                 resultsContainer.classList.remove('hidden');
                 resultsContainer.classList.add('fade-in');
                 interpretationDisplay.innerHTML = '<div class="loader"></div>'; // Show loader
-                
+
                 // --- 2. PERFORM THE CASTING (NEW!) ---
                 const casting = performCasting();
 
@@ -326,7 +374,7 @@
                     // --- 4. CALL THE TEXT-ONLY PROXY ---
                     console.log("Calling text-only proxy for I-Ching interpretation...");
                     console.log("Casting sent:", casting);
-                    
+
                     // This proxy is simpler and likely expects the raw Gemini payload
                     const payload = {
                         contents: [{ parts: [{ text: userQuery }] }], // Send the user's query here
@@ -388,7 +436,7 @@
                 for (let i = 0; i < 6; i++) {
                     castLines.push(castLine());
                 }
-                
+
                 // Helper functions to interpret the cast
                 const getLineType = (n) => (n === 7 || n === 9) ? 'Yang' : 'Yin';
                 const isChanging = (n) => n === 6 || n === 9;
@@ -450,10 +498,10 @@ After your main interpretation, add a section titled "**Summary of the Oracle's 
 
                 // 1. Handle Bold
                 html = html.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
-                
+
                 // 2. Handle Italics
                 html = html.replace(/\*(.+?)\*/g, '<em>$1</em>');
-                
+
                 // 3. Handle stray thematic break asterisks (e.g., "\n*\n")
                 // Replaces a newline, optional space, asterisk, optional space, and newline
                 // with just a single newline. This effectively removes the asterisk line.
@@ -477,10 +525,10 @@ After your main interpretation, add a section titled "**Summary of the Oracle's 
                 if (!currentInterpretationText) return;
 
                 const fullText = `YOUR QUERY:\n====================\n${userQuery}\n\n\nORACLE'S WHISPER:\n====================\n${currentInterpretationText}`;
-                
+
                 const blob = new Blob([fullText], { type: 'text/plain;charset=utf-8' });
                 const url = URL.createObjectURL(blob);
-                
+
                 const link = document.createElement('a');
                 link.href = url;
                 link.download = 'iching_whisper.txt'; // Filename
@@ -492,4 +540,5 @@ After your main interpretation, add a section titled "**Summary of the Oracle's 
         });
     </script>
 </body>
+
 </html>
